@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Mahasiswa</title>
+  </head>
+  <body>
+    <h1>Form Mahasiswa</h1>
+    <!-- Data Mahasiswa -->
+    <fieldset>
+      <legend>Data Mahasiswa</legend>
+      <div>
+        <label for="nama">Nama :</label>
+        <input type="text" name="nama" id="nama" />
+      </div>
+      <div>
+        <label for="nama">NPM :</label>
+        <input type="text" name="npm" id="npm" />
+      </div>
+      <div>
+        <label for="nama">Kelas :</label>
+        <select name="kelas">
+          <option value="" disabled selected>^</option>
+          <option value="IF A">IF A</option>
+          <option value="IF B">IF B</option>
+          <option value="IF C">IF C</option>
+        </select>
+      </div>
+      <div>
+        <label>Jenis Kelamin :</label>
+        <input type="radio" name="jk" value="Pria" /> Pria
+        <input type="radio" name="jk" value="Wanita" /> Wanita
+      </div>
+    </fieldset>
+    <!-- Tempat Tinggal Mahasiswa -->
+    <fieldset>
+      <legend>Tempat Tinggal Mahasiswa</legend>
+      <div>
+        <label for="">Alamat : </label>
+        <textarea name="" id=""></textarea>
+      </div>
+      <div>
+        <label for="kecamatan">Kecamatan : </label>
+        <input type="text" name="kecamatan" id="kecamatan" />
+      </div>
+      <div>
+        <label for="kabupaten">Kabupaten/Kotamadya : </label>
+        <input type="text" name="kabupaten" id="kabupaten" />
+      </div>
+      <div>
+        <label for="provinsi">Provinsi : </label>
+        <input type="text" name="provinsi" id="provinsi" />
+      </div>
+      <div>
+        <label for="kodepos">Kode Pos : </label>
+        <input type="text" name="kodepos" id="kodepos" />
+      </div>
+    </fieldset>
+    <!-- Lain-lainnya -->
+    <fieldset>
+      <legend>Lain-lainnya</legend>
+      <div style="display: flex">
+        <label>Bahasa Pemrograman : </label>
+        <div>
+          <input type="checkbox" name="Hobi[]" value="C / C++" /> C/C++
+          <input type="checkbox" name="Hobi[]" value="Go Lang" /> Go Lang
+          <input type="checkbox" name="Hobi[]" value="Python" /> Python
+          <input type="checkbox" name="Hobi[]" value="Lainnya" /> Lainnya <br />
+          <input type="checkbox" name="Hobi[]" value="PHP" /> PHP
+          <input type="checkbox" name="Hobi[]" value="JavaScript" /> JavaScript
+          <input type="checkbox" name="Hobi[]" value="Ruby" /> Ruby
+        </div>
+      </div>
+      <div style="display: flex">
+        <label>Kegiatan :</label>
+        <div>
+          <input
+            type="checkbox"
+            name="Kegiatan[]"
+            value="Organisasi Internal"
+          />
+          Organisasi Kemahasiswaan
+          <input type="checkbox" name="Kegiatan[]" value="Olahraga" /> Bidang
+          Olahraga
+          <input type="checkbox" name="Kegiatan[]" value="Lainnya" /> Lainnya
+          <br />
+          <input
+            type="checkbox"
+            name="Kegiatan[]"
+            value="Organisasi Eksternal"
+          />
+          Organisasi di Luar Kampus
+          <input type="checkbox" name="Kegiatan[]" value="Bidang Seni" /> Bidang
+          Seni
+        </div>
+      </div>
+    </fieldset>
+    <div>
+      <button>Reset</button>
+      <button>Submit</button>
+    </div>
+  </body>
+</html>
